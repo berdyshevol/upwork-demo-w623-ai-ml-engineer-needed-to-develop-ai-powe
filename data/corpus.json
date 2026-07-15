@@ -1,0 +1,194 @@
+{
+  "courses": [
+    {
+      "id": "cell-bio",
+      "title": "Intro to Cell Biology",
+      "description": "Bioenergetics, membranes, and the cell cycle — BIO 121, weeks 1–6.",
+      "exampleQuestions": [
+        "What drives the proton gradient in the mitochondria?",
+        "How does ATP synthase actually make ATP?",
+        "What happens at the G1/S checkpoint of the cell cycle?"
+      ]
+    },
+    {
+      "id": "euro-history",
+      "title": "Modern European History",
+      "description": "Revolution to reunification, 1789–1989 — HIST 210, weeks 1–6.",
+      "exampleQuestions": [
+        "What was the Reign of Terror and who ran it?",
+        "What did the Congress of Vienna try to restore?",
+        "Why did the 1848 revolutions mostly fail?"
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "id": "cb-01",
+      "courseId": "cell-bio",
+      "docTitle": "Lecture 4 — Oxidative Phosphorylation",
+      "section": "4.2 Chemiosmosis and the proton gradient",
+      "text": "The proton gradient across the inner mitochondrial membrane is driven by the electron transport chain. As electrons pass from NADH through Complexes I, III, and IV, each complex uses the released energy to pump protons out of the mitochondrial matrix into the intermembrane space. Because the inner membrane is impermeable to protons, this pumping builds an electrochemical proton gradient, called the proton-motive force, which stores the energy harvested from food."
+    },
+    {
+      "id": "cb-02",
+      "courseId": "cell-bio",
+      "docTitle": "Lecture 4 — Oxidative Phosphorylation",
+      "section": "4.3 ATP synthase as a rotary motor",
+      "text": "ATP synthase makes ATP by letting protons flow back down the proton gradient into the matrix. Protons cross through the membrane-embedded Fo channel, spinning its rotor ring like a turbine. The rotation twists a central stalk inside the F1 head, and those conformational changes force ADP and inorganic phosphate together into ATP. Roughly 2.7 protons are consumed per ATP molecule synthesized; without the gradient, the enzyme stops."
+    },
+    {
+      "id": "cb-03",
+      "courseId": "cell-bio",
+      "docTitle": "Lecture 4 — Oxidative Phosphorylation",
+      "section": "4.4 Why the gradient matters for ATP yield",
+      "text": "The proton gradient matters because it is the cell's convertible energy currency between food and ATP. Each NADH delivered to the electron transport chain funds enough proton pumping for about 2.5 ATP, and each FADH2 for about 1.5, since FADH2 enters at Complex II and skips one pumping site. Uncouplers that leak protons across the membrane collapse the gradient: electron transport still runs, but ATP output falls to near zero and the energy escapes as heat."
+    },
+    {
+      "id": "cb-04",
+      "courseId": "cell-bio",
+      "docTitle": "Lecture 3 — Central Metabolism",
+      "section": "3.1 Glycolysis",
+      "text": "Glycolysis splits one glucose molecule into two pyruvate molecules in the cytosol, with no oxygen required. The pay-off phase nets two ATP by substrate-level phosphorylation and reduces two NAD+ to NADH. Because it needs no membrane and no organelle, glycolysis is thought to be evolutionarily ancient and is shared by nearly every cell type studied in this course."
+    },
+    {
+      "id": "cb-05",
+      "courseId": "cell-bio",
+      "docTitle": "Lecture 3 — Central Metabolism",
+      "section": "3.4 The citric acid cycle",
+      "text": "In the mitochondrial matrix, pyruvate is oxidized to acetyl-CoA, which enters the citric acid cycle. One turn of the cycle releases two molecules of carbon dioxide and reduces three NAD+ to NADH and one FAD to FADH2. The cycle itself makes very little ATP directly; its real job is to load electron carriers that then feed the electron transport chain."
+    },
+    {
+      "id": "cb-06",
+      "courseId": "cell-bio",
+      "docTitle": "Lecture 2 — Membranes",
+      "section": "2.1 The fluid mosaic model",
+      "text": "A cell membrane is a phospholipid bilayer studded with proteins that drift laterally within it, the arrangement described by the fluid mosaic model. Hydrophilic phosphate heads face the water on both sides while hydrophobic fatty acid tails point inward, which is why the bilayer blocks ions and charged molecules but lets small nonpolar molecules slip across. Cholesterol tunes the fluidity of the membrane as temperature changes."
+    },
+    {
+      "id": "cb-07",
+      "courseId": "cell-bio",
+      "docTitle": "Lecture 2 — Membranes",
+      "section": "2.5 Transport across membranes",
+      "text": "Passive transport moves a solute down its concentration gradient and costs the cell nothing, either by simple diffusion or through a channel protein. Active transport moves a solute against its gradient and must be paid for, usually with ATP: the sodium-potassium pump spends one ATP to export three sodium ions and import two potassium ions, keeping the cell's resting electrical charge negative inside."
+    },
+    {
+      "id": "cb-08",
+      "courseId": "cell-bio",
+      "docTitle": "Lecture 6 — The Cell Cycle",
+      "section": "6.2 The G1/S checkpoint",
+      "text": "At the G1/S checkpoint, sometimes called the restriction point, the cell decides whether to commit to dividing. It checks cell size, nutrient supply, growth factor signals, and above all whether its DNA is damaged. The retinoblastoma protein holds the E2F transcription factor hostage until cyclin D-CDK4 phosphorylates it; if DNA damage is detected, p53 induces p21, which blocks that phosphorylation and arrests the cell in G1 rather than copying a broken genome."
+    },
+    {
+      "id": "cb-09",
+      "courseId": "cell-bio",
+      "docTitle": "Lecture 6 — The Cell Cycle",
+      "section": "6.4 Mitosis in five acts",
+      "text": "Mitosis proceeds through prophase, prometaphase, metaphase, anaphase, and telophase. Chromosomes condense, the nuclear envelope breaks down, and spindle microtubules capture kinetochores until every chromosome is aligned at the metaphase plate. Only then does the spindle assembly checkpoint release the anaphase-promoting complex, which destroys the cohesin holding sister chromatids together and lets them separate to opposite poles."
+    },
+    {
+      "id": "cb-10",
+      "courseId": "cell-bio",
+      "docTitle": "Lecture 5 — Genetic Information",
+      "section": "5.3 DNA replication",
+      "text": "DNA replication is semiconservative: each daughter helix keeps one parental strand. Helicase unwinds the double helix and DNA polymerase extends new strands only in the five-prime to three-prime direction. That constraint makes one strand leading and continuous while the lagging strand is built backwards in short Okazaki fragments, which ligase later stitches together."
+    },
+    {
+      "id": "cb-11",
+      "courseId": "cell-bio",
+      "docTitle": "Lecture 5 — Genetic Information",
+      "section": "5.6 Translation at the ribosome",
+      "text": "Ribosomes translate messenger RNA into protein by reading three-nucleotide codons. Transfer RNA molecules carrying amino acids pair their anticodons to each codon in the A site, the large subunit catalyzes the peptide bond, and the ribosome ratchets along one codon at a time. A stop codon recruits release factors instead of a transfer RNA, freeing the finished polypeptide chain."
+    },
+    {
+      "id": "cb-12",
+      "courseId": "cell-bio",
+      "docTitle": "Lecture 7 — Cell Signaling",
+      "section": "7.2 Apoptosis",
+      "text": "Apoptosis is programmed cell death, an orderly demolition that protects the tissue around it. When mitochondria release cytochrome c into the cytosol, it nucleates the apoptosome, which activates a cascade of caspase enzymes that chop up the cytoskeleton and fragment the DNA. The dying cell shrinks into neat membrane-bound blebs that neighbours ingest, so no inflammatory contents ever spill out."
+    },
+    {
+      "id": "eh-01",
+      "courseId": "euro-history",
+      "docTitle": "Unit 1 — The French Revolution",
+      "section": "1.4 The Reign of Terror, 1793–94",
+      "text": "The Reign of Terror was run by the Committee of Public Safety, the twelve-man emergency executive dominated by Maximilien Robespierre from mid-1793. Facing foreign invasion and civil war in the Vendée, the Committee governed by decree, and the Law of Suspects let revolutionary tribunals condemn citizens on the vaguest evidence. Roughly seventeen thousand people were guillotined before the Thermidorian Reaction of July 1794 sent Robespierre himself to the scaffold."
+    },
+    {
+      "id": "eh-02",
+      "courseId": "euro-history",
+      "docTitle": "Unit 1 — The French Revolution",
+      "section": "1.1 From the Estates-General to 1789",
+      "text": "Louis XVI summoned the Estates-General in May 1789 because the French crown was bankrupt after subsidising the American war. When voting by order threatened to bury the Third Estate, its deputies declared themselves the National Assembly and swore the Tennis Court Oath not to disband until France had a constitution. The storming of the Bastille that July turned a constitutional quarrel into a popular revolution."
+    },
+    {
+      "id": "eh-03",
+      "courseId": "euro-history",
+      "docTitle": "Unit 2 — Napoleon",
+      "section": "2.3 The Napoleonic Code",
+      "text": "The Napoleonic Code of 1804 replaced a patchwork of regional customs with one civil law for all of France. It locked in the revolution's core social gains — equality before the law, secure property rights, and secular civil marriage — while stripping women of most independent legal standing and restoring paternal authority. Napoleon's armies exported the Code across Europe, and it still underpins civil law systems worldwide."
+    },
+    {
+      "id": "eh-04",
+      "courseId": "euro-history",
+      "docTitle": "Unit 3 — Restoration",
+      "section": "3.1 The Congress of Vienna, 1815",
+      "text": "The Congress of Vienna tried to restore the balance of power and the principle of legitimacy that Napoleon had wrecked. Guided by Metternich, the great powers put Bourbon and other legitimate dynasties back on their thrones and ringed France with strengthened neighbours rather than punishing it into revanchism. The settlement deliberately ignored liberal and national aspirations, and it kept Europe free of general war for ninety-nine years."
+    },
+    {
+      "id": "eh-05",
+      "courseId": "euro-history",
+      "docTitle": "Unit 3 — Restoration",
+      "section": "3.4 The revolutions of 1848",
+      "text": "The revolutions of 1848 failed mostly because their coalitions broke apart. Liberal middle-class constitutionalists wanted a parliament and property rights; radical workers wanted bread and the vote; and nationalists in the Habsburg lands wanted things that flatly contradicted each other. Once the propertied liberals took fright at social revolution they made peace with the old dynasties, whose armies had never actually been defeated, and the Frankfurt Parliament talked for a year before Prussia's king refused its crown."
+    },
+    {
+      "id": "eh-06",
+      "courseId": "euro-history",
+      "docTitle": "Unit 4 — Industry",
+      "section": "4.2 The Industrial Revolution",
+      "text": "Britain industrialised first because coal, capital, colonial markets, and a mobile workforce happened to coincide there. Steam power freed factories from riverbanks, and railways then collapsed the cost of moving goods and people. The social cost landed on the new industrial cities, where life expectancy in 1840s Manchester fell below thirty and where the factory system produced both the modern working class and the labour politics that followed it."
+    },
+    {
+      "id": "eh-07",
+      "courseId": "euro-history",
+      "docTitle": "Unit 5 — Nation-States",
+      "section": "5.3 German unification",
+      "text": "Bismarck unified Germany through three deliberate wars — against Denmark in 1864, Austria in 1866, and France in 1870 — rather than through the speeches and parliamentary majorities of 1848. His achievement was to bind German nationalism to Prussian conservatism, so that the new Empire proclaimed at Versailles in 1871 had a parliament elected by universal male suffrage but a chancellor answerable only to the Kaiser."
+    },
+    {
+      "id": "eh-08",
+      "courseId": "euro-history",
+      "docTitle": "Unit 6 — The First World War",
+      "section": "6.1 Origins of the war",
+      "text": "The First World War grew out of an alliance system that turned a Balkan assassination into a continental catastrophe. Rigid mobilisation timetables, a naval arms race, and Germany's Schlieffen Plan meant that once Austria-Hungary moved against Serbia in July 1914, each government felt it was reacting to someone else's clock. Historians still argue over how much blame Berlin's blank cheque to Vienna deserves."
+    },
+    {
+      "id": "eh-09",
+      "courseId": "euro-history",
+      "docTitle": "Unit 6 — The First World War",
+      "section": "6.5 The Treaty of Versailles",
+      "text": "The Treaty of Versailles of 1919 assigned Germany war guilt under Article 231, imposed reparations, stripped its colonies, and capped its army at one hundred thousand men. Keynes attacked the terms as economically self-defeating at the time. The treaty was harsh enough to enrage Germans but too weak to keep Germany down, and the Weimar Republic carried its resentment from birth."
+    },
+    {
+      "id": "eh-10",
+      "courseId": "euro-history",
+      "docTitle": "Unit 7 — Revolution and Dictatorship",
+      "section": "7.1 The Russian Revolution of 1917",
+      "text": "Russia had two revolutions in 1917. In February, bread riots and army mutinies in Petrograd toppled the Tsar and produced a Provisional Government that fatally chose to stay in the war. In October, Lenin's Bolsheviks seized power with the promise of peace, land, and bread, and the civil war that followed left a one-party state governing by decree and terror."
+    },
+    {
+      "id": "eh-11",
+      "courseId": "euro-history",
+      "docTitle": "Unit 8 — The Cold War",
+      "section": "8.2 The Marshall Plan",
+      "text": "The Marshall Plan sent roughly thirteen billion dollars of American aid to Western Europe from 1948, aimed less at rubble than at the despair that made communism attractive. Stalin forced the states in his sphere to refuse it, which hardened the division of the continent into two blocs. The aid came tied to trade liberalisation and set the pattern of Atlantic economic integration."
+    },
+    {
+      "id": "eh-12",
+      "courseId": "euro-history",
+      "docTitle": "Unit 8 — The Cold War",
+      "section": "8.6 1989 and the fall of the Berlin Wall",
+      "text": "The Berlin Wall opened on 9 November 1989 partly by accident, when a Politburo spokesman misread a note at a press conference and announced that travel was free immediately. Behind the blunder lay Gorbachev's refusal to send Soviet tanks to prop up satellite regimes, Poland's Solidarity precedent, and Hungary opening its Austrian border that summer. Within a year Germany was reunified."
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "total": 13,
+  "passing": 13,
+  "spec_files": ["tests/acceptance.spec.ts"]
+}
