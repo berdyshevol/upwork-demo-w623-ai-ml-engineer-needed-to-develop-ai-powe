@@ -1,5 +1,10 @@
 # TutorRAG
 
+## Live demo
+
+https://upwork-demo-w623-ai-ml-engineer-nee.vercel.app
+
+
 A course-scoped AI tutor: ask a free-form question about a course's material and get a
 streaming answer built **only** from that course's seeded passages, with a citation
 behind every claim that opens the exact source text.
